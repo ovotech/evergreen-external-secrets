@@ -223,7 +223,6 @@ func (c *Client) PushSecret(ctx context.Context, secret *corev1.Secret, pushSecr
 			Labels: map[string]string{
 				managedByKey: managedByValue,
 			},
-			Replication: replication,
 		}
 
 		// fix: cannot set Replication at all when using regional Secrets.
